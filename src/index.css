@@ -21,6 +21,9 @@ body {
   display: flex;
   justify-content: space-between;
 }
+.num {
+  padding: 30px;
+}
 
 .numbers > div {
   height: 40px;
